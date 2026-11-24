@@ -49,7 +49,7 @@ Further calls on request of tutors:
 | Action | Call | Effect in Virtualbadge.io |
 |---|---|---|
 | Send email again | `POST recipient/{id}/send-email/` | same email once more, at most 10 times per certificate, no credit |
-| Issue again | `POST recipient/{id}/replace/` | new certificate with current data, the old one becomes invalid, 1 credit |
+| Issue again | `POST recipient/{id}/replace/` | corrected certificate with current data, the old one becomes invalid, no credit |
 
 ## Requirements
 
@@ -63,7 +63,7 @@ Further calls on request of tutors:
 | Virtualbadge.io | organisation with API access, at least one active template, enough credits |
 | API key | Virtualbadge.io admin panel, Account Settings, Integration |
 
-Every issue and every reissue uses one credit in Virtualbadge.io. Read requests and sending the email again are free.
+Every new certificate uses one credit in Virtualbadge.io, also **Retry issuing** when it creates a new one. Correcting a certificate with **Issue again**, sending the email again and read requests are free.
 
 ## Installation
 

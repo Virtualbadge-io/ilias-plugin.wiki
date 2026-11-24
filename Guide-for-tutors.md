@@ -101,7 +101,7 @@ ILIAS checks issued certificates against Virtualbadge.io once a day. If a certif
 | Release all … | "after release", several participants have completed | issues to everyone who has completed the course |
 | Retry issuing | Error, Deleted in Virtualbadge.io | new attempt, for example after a missing value has been filled in. Uses one credit if a new certificate is created |
 | Send email again | Issued | Virtualbadge.io sends the email once more to the original address. No new certificate, no credit, at most 10 times |
-| Issue again | Issued | new certificate with the current data from ILIAS. The old one becomes invalid in Virtualbadge.io. Uses one credit |
+| Issue again | Issued | corrects the certificate with the current data from ILIAS: a new version replaces it, the old link becomes invalid. No credit |
 
 ```mermaid
 flowchart LR
